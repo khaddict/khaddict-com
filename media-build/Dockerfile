@@ -1,4 +1,4 @@
-FROM alpine:3.24 AS builder
+FROM alpine:3.25 AS builder
 RUN apk add --no-cache vips-tools imagemagick
 COPY media/ /data/
 COPY process-icons.sh /tmp/process-icons.sh
